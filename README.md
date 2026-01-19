@@ -1,7 +1,5 @@
 # AI Face Emotion & Persona Overlay
 
-Created by tubakhxn
-
 Realtime webcam app that detects faces with MediaPipe, infers emotions (fast heuristics or optional DL), and draws a cyberpunk neon HUD with persona labels and screenshot support.
 
 This README collects everything you need to run, tune, and publish the project on GitHub.
@@ -176,11 +174,11 @@ This project is provided as-is. If you want, I can add an `LICENSE` file (MIT) t
 
 ---
 
-Created with love by tubakhxn
+Created with love by aparna
 
 # AI Face Emotion & Persona Overlay
 
-Created with love by tubakhxn
+Created with love by aparna
 
 A realtime webcam application that detects faces (MediaPipe), infers an emotion (fast landmark heuristics or optional DL via ONNX/DeepFace), and draws a cyberpunk neon HUD with persona overlays and screenshot support.
 
